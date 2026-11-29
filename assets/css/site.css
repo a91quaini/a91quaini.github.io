@@ -69,7 +69,8 @@ p { margin: 0 0 18px; }
 .profile .position strong { font-weight: 500; }
 .profile .background { color: var(--muted); font-size: 0.94rem; }
 .profile-photo { width: 156px; height: auto; border-radius: 4px; margin-top: 6px; }
-.profile-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 28px; }
+.profile .research-intro { margin-bottom: 4px; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .profile .email { margin: 10px 0 0; font-size: 0.94rem; overflow-wrap: anywhere; }
 .paper-list, .course-list { list-style: none; padding: 0; margin: 0; }
 .paper-list li, .course-list li { padding-block: 22px; border-bottom: 1px solid var(--line); }

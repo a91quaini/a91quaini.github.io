@@ -11,7 +11,7 @@ redirect_from:
   <li>
     <h3><a href="https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.05750">Smart Stochastic Discount Factors</a></h3>
     <p class="authors">Sofonias A. Korsaye, Alberto Quaini, Fabio Trojani</p>
-    <p class="publication">2025 · Forthcoming in <em>Management Science</em></p>
+    <p class="publication">2026 · <em>Management Science</em> 72(8), 6580–6602</p>
   </li>
   <li>
     <h3><a href="https://doi.org/10.2139/ssrn.4574683">Tradable Factor Risk Premia and Oracle Tests of Asset Pricing Models</a></h3>
@@ -32,6 +32,16 @@ redirect_from:
     <h3><a href="https://doi.org/10.2139/ssrn.5421496">Global News Networks and Return Predictability</a></h3>
     <p class="authors">Gustavo Freire, Ali Moin, Alberto Quaini, Amar Soebhag</p>
     <p class="publication">2026 · R&amp;R at <em>Journal of Financial and Quantitative Analysis</em></p>
+  </li>
+  <li>
+    <h3><a href="https://doi.org/10.2139/ssrn.7687819">Orthogonal Inference for Machine Learning Forecasts</a></h3>
+    <p class="authors">Alberto Quaini</p>
+    <p class="publication">2026 · Submitted to <em>Journal of Econometrics</em></p>
+  </li>
+  <li>
+    <h3><a href="https://doi.org/10.48550/arXiv.2607.13112">Anchored Geodesic Analysis for Multivariate Extremes</a></h3>
+    <p class="authors">Alberto Quaini, Chen Zhou</p>
+    <p class="publication">2026 · Working paper · A new version is coming soon.</p>
   </li>
 </ul>
 
